@@ -1,7 +1,7 @@
 # Supervisor review brief — Ask & Simulate v3
 
 **Purpose:** Obtain written supervisor approval of the updated v3 project scope and draft evaluation targets before reporting experimental results.
-**Status:** For supervisor review. No approval is implied by this document.
+**Status:** Superseded. Supervisor approval is no longer part of the process (team decision, 2026-11-28). This file is kept for the draft targets in section 2. Calibration error, optimizer stability and task-time reduction are defined in `docs/decisions/ADR-002-evaluation-thresholds.md`. The other four targets still need confirmation by the team.
 
 ## 1. Updated project scope
 
@@ -43,11 +43,11 @@ These are proposed targets, not achieved results. They must be agreed before eva
 | Router accuracy | >= 90% | Correct routing across historical SQL, simulation, optimization, clarification and refusal cases. Confirm class balance and test-set size. |
 | Parameter extraction accuracy | >= 85% | Correct extraction of required simulation/optimization inputs against labelled test cases. Define exact-match versus tolerance-based scoring. |
 | p5–p95 interval coverage | 85–95% | Share of held-out product-weeks where actual demand falls inside the predicted p5–p95 interval. Report per product and overall. |
-| Calibration error | TBD with supervisor | Agree metric, aggregation and acceptable threshold after inspecting WWI data and baseline behaviour. |
-| Optimizer stability | TBD with supervisor | Agree what constitutes stability (e.g. feasibility, repeatability under fixed inputs/seeds, and sensitivity under small input changes). |
-| Task-time reduction | TBD with supervisor | Agree baseline task, comparison method, participant/sample size and target reduction. |
+| Calibration error | Defined in ADR-002 (numeric values TBD) | Agree metric, aggregation and acceptable threshold after inspecting WWI data and baseline behaviour. |
+| Optimizer stability | Defined in ADR-002 (numeric values TBD) | Agree what constitutes stability (e.g. feasibility, repeatability under fixed inputs/seeds, and sensitivity under small input changes). |
+| Task-time reduction | Defined in ADR-002 (numeric values TBD) | Agree baseline task, comparison method, participant/sample size and target reduction. |
 
-## 3. Questions requiring supervisor confirmation
+## 3. Original questions for the supervisor (no longer required)
 
 1. Is the updated v3 scope and the WWI dataset with an Egyptian EGP cost layer acceptable?
 2. Is the template-based LP/MILP optimizer, validated through the inventory twin and requiring human approval, acceptable?
@@ -58,7 +58,7 @@ These are proposed targets, not achieved results. They must be agreed before eva
 
 ## 4. Sign-off record
 
-Complete only after receiving the supervisor's response.
+Not required (see Status). Left blank for the record.
 
 - Supervisor name: TBD
 - Approval decision: Pending
