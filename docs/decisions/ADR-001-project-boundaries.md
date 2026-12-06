@@ -1,6 +1,6 @@
 # ADR-001: Project boundaries and responsibility split
 
-- **Status:** Accepted by the team as the v3 proposal baseline (supervisor approval pending)
+- **Status:** Accepted by the team as the v3 proposal baseline. Supervisor approval is not part of the process (team decision, 2026-11-28)
 - **Date:** 2026-11-21
 
 ## Context

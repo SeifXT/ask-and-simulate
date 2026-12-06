@@ -29,7 +29,7 @@ This is the v3 proposal's intended architecture, not a claim that every componen
 - Verify stock history can be reconstructed from transactions. Do not assume a holdings table is historical.
 - Select one stock group and 3–5 sufficiently active products or product groups.
 - Use one replenishment process and a lost-sales assumption in the core simulator. Backorders are an optional stretch switch only.
-- Start each simulation from recorded stock on hand.
+- Start each simulation from an assumed, labelled opening stock. D1 found that historical stock cannot be rebuilt from the WWI data.
 - Distinguish observed data, derived values, model outputs and assumed financial inputs in storage, API responses and UI labels.
 
 ## Twin parameters

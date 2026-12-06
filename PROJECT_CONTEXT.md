@@ -2,8 +2,8 @@
 
 **Purpose:** Canonical context for all six team members and their AI workspaces. Read this before proposing changes or generating project code.
 **Project:** Ask & Simulate
-**Last updated:** 2026-11-21
-**Baseline:** Team-approved v3 proposal and current repository documentation. Supervisor approval is pending (see `docs/supervisor-review-v3.md`).
+**Last updated:** 2026-12-06
+**Baseline:** Team-approved v3 proposal and current repository documentation. Supervisor approval is not part of the process (team decision, 2026-11-28). The team sets the evaluation thresholds jointly (see `docs/decisions/ADR-002-evaluation-thresholds.md`).
 **Status:** Initial shared context. Items marked TBD are deliberately unresolved; do not invent values.
 
 ## 1. Project in one paragraph
@@ -52,6 +52,8 @@ Use WWI as the primary dataset. Before implementation depends on it, verify:
 - delivery timestamps and whether the proposed 70/30 chronological split is viable.
 
 The exact PostgreSQL schema/mappings, chosen stock group/products, opening-stock reconstruction, simulation parameter bounds, objective/constraint catalog, financial values and API contracts are **TBD until their corresponding spike tests/specification/contract tasks are completed**. Do not make up values or present assumptions as verified facts.
+
+**Update 2026-12-06:** The stock group and products were chosen in D1 (Packaging Materials; items 191, 177, 199, 184, 193; team sign-off pending) and the PostgreSQL schema and data load are done (D2, PR #4). Historical stock cannot be rebuilt, so the twin starts from an assumed, labelled opening stock. Drafts in progress: `docs/simulator-spec.md`, `docs/api-contracts.md`, `docs/optimizer-catalog.md`. Their open items stay TBD.
 
 For every EGP input record: identifier, value, unit, sourced/assumed classification, source or rationale, date checked and owner. Avoid double-counting lost revenue and lost margin.
 
