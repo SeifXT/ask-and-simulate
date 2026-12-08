@@ -53,7 +53,7 @@ Use WWI as the primary dataset. Before implementation depends on it, verify:
 
 The exact PostgreSQL schema/mappings, chosen stock group/products, opening-stock reconstruction, simulation parameter bounds, objective/constraint catalog, financial values and API contracts are **TBD until their corresponding spike tests/specification/contract tasks are completed**. Do not make up values or present assumptions as verified facts.
 
-**Update 2026-12-06:** The stock group and products were chosen in D1 (Packaging Materials; items 191, 177, 199, 184, 193; team sign-off pending) and the PostgreSQL schema and data load are done (D2, PR #4). Historical stock cannot be rebuilt, so the twin starts from an assumed, labelled opening stock. Drafts in progress: `docs/simulator-spec.md`, `docs/api-contracts.md`, `docs/optimizer-catalog.md`. Their open items stay TBD.
+**Update 2026-12-06:** The stock group and products were chosen in D1 (Packaging Materials; items 191, 177, 199, 184, 193; approved by the team on 2026-12-07) and the PostgreSQL schema and data load are done (D2, PR #4). Historical stock cannot be rebuilt, so the twin starts from an assumed, labelled opening stock. Drafts in progress: `docs/simulator-spec.md`, `docs/api-contracts.md`, `docs/optimizer-catalog.md`. Their open items stay TBD.
 
 For every EGP input record: identifier, value, unit, sourced/assumed classification, source or rationale, date checked and owner. Avoid double-counting lost revenue and lost margin.
 
