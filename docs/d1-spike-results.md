@@ -1,7 +1,7 @@
 # D1: Wide World Importers spike-test results
 
-**Decision: CONDITIONAL GO** (proposed; team to confirm and date it below)
-**Dataset:** Microsoft Wide World Importers (OLTP), restored in SQL Server. Not yet migrated to PostgreSQL (task D2).
+**Decision: CONDITIONAL GO** (approved by the whole team on 2026-12-07)
+**Dataset:** Microsoft Wide World Importers (OLTP), restored in SQL Server. Since migrated to PostgreSQL (task D2, done).
 **Caveat to keep in the report:** WWI is a synthetic, US-based sample database. Results validate the method, not accuracy on real business data.
 
 ## Criteria (written before running the queries)
@@ -42,4 +42,4 @@ DataCo Smart Supply Chain (Mendeley, CC BY 4.0). Name confirmed by: ________
 
 ## Sign-off
 
-Decided by: ________  Date: ________
+Decided by: all six team members  Date: 2026-12-07
