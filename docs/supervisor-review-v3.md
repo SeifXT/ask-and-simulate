@@ -1,7 +1,7 @@
 # Supervisor review brief — Ask & Simulate v3
 
 **Purpose:** Obtain written supervisor approval of the updated v3 project scope and draft evaluation targets before reporting experimental results.
-**Status:** Superseded. Supervisor approval is no longer part of the process (team decision, 2026-11-28). This file is kept for the draft targets in section 2. Calibration error, optimizer stability and task-time reduction are defined in `docs/decisions/ADR-002-evaluation-thresholds.md`. The other four targets still need confirmation by the team.
+**Status:** Superseded for supervisor sign-off (team decision, 2026-11-28). Kept for the v3 scope and evaluation targets in section 2. All six team members confirmed the v3 scope, the four targets in section 2 (SQL >= 80%, router >= 90%, extraction >= 85%, p5-p95 coverage 85-95%), and `docs/decisions/ADR-002-evaluation-thresholds.md` on 2026-12-15.
 
 ## 1. Updated project scope
 

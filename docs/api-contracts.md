@@ -1,6 +1,6 @@
 # API contracts (task I1)
 
-- **Status:** Draft. Becomes Accepted when signed off by R3, R4 and R5 (roles to be assigned). Formal JSON Schema files and mock responses (served by the stub API, task I2) come after sign-off.
+- **Status:** Signed off by all six team members (including R3, R4 and R5) on 2026-12-15. Formal JSON Schema files and mock responses (served by the stub API, task I2) remain open.
 - **Date:** 2026-12-06
 - **Reminder:** WWI is synthetic and US-based. Every example value below is a placeholder shown as `<like this>` unless noted. Placeholders are not results.
 
@@ -102,4 +102,4 @@ If a simulation or solve is slow, the response is `status: running` with a `job_
 - Error codes and their wording.
 - Final request bodies.
 - Formal JSON Schema files and stub mock responses (after sign-off; I2).
-- Sign-off by R3, R4 and R5.
+- Sign-off by R3, R4 and R5 (completed 2026-12-15).

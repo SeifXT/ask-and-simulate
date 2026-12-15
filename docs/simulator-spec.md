@@ -1,6 +1,6 @@
 # Simulator specification (task T3)
 
-- **Status:** Draft. Becomes Accepted when approved by R5 and R2 (roles to be assigned).
+- **Status:** Accepted (confirmed by all six team members, including R5 and R2, on 2026-12-15). Open items in section 8 remain TBD until their linked tasks are completed.
 - **Date:** 2026-12-06
 - **Reminder:** WWI is synthetic and US-based. Results show that the method works, not accuracy on a real business.
 

@@ -1,6 +1,6 @@
 # Requirements and personas (task P2)
 
-- **Status:** Draft. Becomes Accepted when approved by the team (owner: R1 Seif; reviewer: R2 Hana Mansour; defense check).
+- **Status:** Accepted (approved by all six team members on 2026-12-15; owner: R1 Seif; reviewer: R2 Hana Mansour; defense check).
 - **Date:** 2026-12-07
 - **Reminder:** WWI is synthetic and US-based. The Egyptian setting comes only from the EGP cost layer.
 
@@ -18,7 +18,7 @@
 
 ## 2. Success measures
 
-See `docs/decisions/ADR-002-evaluation-thresholds.md` for calibration error, optimizer stability and task-time reduction. The other four draft targets (SQL accuracy, router accuracy, extraction accuracy, p5-p95 coverage) are in `docs/supervisor-review-v3.md` and still need team confirmation.
+See `docs/decisions/ADR-002-evaluation-thresholds.md` for calibration error, optimizer stability and task-time reduction. The other four targets (SQL accuracy, router accuracy, extraction accuracy, p5-p95 coverage) in `docs/supervisor-review-v3.md` were confirmed by all six team members on 2026-12-15.
 
 ## 3. Sample questions (starting set, 40)
 
@@ -95,4 +95,4 @@ Good refusals say what the manager can do instead.
 - Persona details to be confirmed or changed by the manager interviews (P13).
 - Human rewrite and independent verification of all 40 questions, and human-computed answers for the look-back questions marked "to be computed".
 - Allowed ranges for what-if settings (G2).
-- Team approval of this document.
+- Team approval of this document (completed 2026-12-15).

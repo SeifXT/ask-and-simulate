@@ -2,7 +2,7 @@
 
 **Purpose:** Canonical context for all six team members and their AI workspaces. Read this before proposing changes or generating project code.
 **Project:** Ask & Simulate
-**Last updated:** 2026-12-06
+**Last updated:** 2026-12-15
 **Baseline:** Team-approved v3 proposal and current repository documentation. Supervisor approval is not part of the process (team decision, 2026-11-28). The team sets the evaluation thresholds jointly (see `docs/decisions/ADR-002-evaluation-thresholds.md`).
 **Status:** Initial shared context. Items marked TBD are deliberately unresolved; do not invent values.
 
@@ -53,7 +53,9 @@ Use WWI as the primary dataset. Before implementation depends on it, verify:
 
 The exact PostgreSQL schema/mappings, chosen stock group/products, opening-stock reconstruction, simulation parameter bounds, objective/constraint catalog, financial values and API contracts are **TBD until their corresponding spike tests/specification/contract tasks are completed**. Do not make up values or present assumptions as verified facts.
 
-**Update 2026-12-06:** The stock group and products were chosen in D1 (Packaging Materials; items 191, 177, 199, 184, 193; approved by the team on 2026-12-07) and the PostgreSQL schema and data load are done (D2, PR #4). Historical stock cannot be rebuilt, so the twin starts from an assumed, labelled opening stock. Drafts in progress: `docs/simulator-spec.md`, `docs/api-contracts.md`, `docs/optimizer-catalog.md`. Their open items stay TBD.
+**Update 2026-12-06:** The stock group and products were chosen in D1 (Packaging Materials; items 191, 177, 199, 184, 193; approved by the team on 2026-12-07) and the PostgreSQL schema and data load are done (D2, PR #4). Historical stock cannot be rebuilt, so the twin starts from an assumed, labelled opening stock.
+
+**Update 2026-12-15:** Task D3 is merged (PR #10): `docs/data-dictionary.md` and the `core`-only SQL allowlist (`backend/src/ask_simulate/sql/allowlist.py`) are complete. All six team members confirmed `docs/decisions/ADR-002-evaluation-thresholds.md`, the four targets in `docs/supervisor-review-v3.md` (P14), `docs/simulator-spec.md` (T3), `docs/requirements-and-personas.md` (P2), the contract sign-off for `docs/api-contracts.md` (I1; stub mock responses still pending in I2), and use of this `PROJECT_CONTEXT.md` file (I16). `docs/optimizer-catalog.md` (O1) remains a draft with bounds TBD.
 
 For every EGP input record: identifier, value, unit, sourced/assumed classification, source or rationale, date checked and owner. Avoid double-counting lost revenue and lost margin.
 
@@ -101,13 +103,11 @@ When details conflict, raise the conflict rather than silently choosing. Keep th
 ## 10. Decisions still required
 
 Do not invent answers to these:
-- WWI spike-test results and final stock group/products.
-- PostgreSQL schema and table/column mapping.
-- Historical stock reconstruction method and opening balance.
-- Exact parameter bounds and clamp-versus-reject rules.
-- Demand/lead-time distributions and calibration choices.
-- Objective and constraint catalog, units, bounds and provenance.
-- Final API request/response contracts for `/ask`, `/simulate` and `/optimize`.
+- Historical stock opening-balance choice (assumed; historical stock cannot be rebuilt).
+- Exact parameter bounds and clamp-versus-reject rules (G2).
+- Demand/lead-time distributions and calibration choices (T1, T2).
+- Objective and constraint catalog bounds and provenance (O1, G6).
+- Final JSON Schema files and stub mock responses for `/ask`, `/simulate` and `/optimize` (I1, I2).
 - Model provider and any external service choices.
 - Final scenario-based optimization scope and sample-average-approximation design.
 - Deployment and operational configuration.

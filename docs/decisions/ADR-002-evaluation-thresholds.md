@@ -1,13 +1,13 @@
 # ADR-002: Evaluation thresholds and how they are decided
 
-- **Status:** Proposed. Becomes Accepted when all six members confirm below.
+- **Status:** Accepted (confirmed by all six team members on 2026-12-15).
 - **Date:** 2026-11-28
 
 ## Context
 
 Three evaluation measures had no agreed definition: calibration error, optimizer stability and task-time reduction. The team decides them jointly, with AI help. Supervisor approval is not part of the process (team statement, 2026-11-28).
 
-The other draft targets in `docs/supervisor-review-v3.md` (SQL accuracy, router accuracy, extraction accuracy, p5-p95 coverage) are not changed by this note and still need team confirmation.
+The other four draft targets in `docs/supervisor-review-v3.md` (SQL accuracy, router accuracy, extraction accuracy, p5-p95 coverage) were also confirmed by all six team members on 2026-12-15.
 
 The data is synthetic (WWI). These thresholds show that the method works, not accuracy on real business data.
 
@@ -31,11 +31,13 @@ Related Trello cards: P1, P14, T1, T7, O5, O7, O11, P5, P6, P7, P16.
 
 ## Confirmation
 
+Confirmed by all six team members on 2026-12-15 (individual role-to-name mapping TBD in P3).
+
 | Role | Name | Date | Confirmed |
 | --- | --- | --- | --- |
-| R1 | | | |
-| R2 | | | |
-| R3 | | | |
-| R4 | | | |
-| R5 | | | |
-| R6 | | | |
+| R1 | Seif | 2026-12-15 | Yes |
+| R2 | Hana Mansour | 2026-12-15 | Yes |
+| R3 | TBD | 2026-12-15 | Yes |
+| R4 | TBD | 2026-12-15 | Yes |
+| R5 | TBD | 2026-12-15 | Yes |
+| R6 | TBD | 2026-12-15 | Yes |
