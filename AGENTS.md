@@ -19,12 +19,12 @@ The team uses Windows and PowerShell. Give PowerShell commands, not bash.
 ## How to work
 - Work on ONE Trello task at a time, in dependency order. Tell me the task ID first.
 - Show your plan in simple language and wait for approval before changing files.
-- Use a short branch (for example feat/sql-validator). Never push to main.
-- Open a pull request and link the Trello card. A human reviewer approves and merges.
+- Use a short branch (for example feat/sql-validator). Only push to main with explicit human approval first.
+- Open a pull request and link the Trello card. Only merge with explicit human approval first.
 - Write tests with the code. Stop at each gate (G1 to G8) for a human check.
 
 ## GitHub and Trello rules
-- Never merge a pull request. Never push to main.
+- Only merge a pull request or push/pull to main with explicit human approval first.
 - When you start a task, move its Trello card to In Progress.
 - Only edit the Trello board (moving cards to Done, updating checklists, or editing/deleting cards) with explicit human approval first.
 - Never edit or delete other people's comments without explicit approval.
