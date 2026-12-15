@@ -26,8 +26,8 @@ The team uses Windows and PowerShell. Give PowerShell commands, not bash.
 ## GitHub and Trello rules
 - Never merge a pull request. Never push to main.
 - When you start a task, move its Trello card to In Progress.
-- Never move a card to Done. A human does that after review.
-- Never edit or delete other people's cards or comments.
+- Only edit the Trello board (moving cards to Done, updating checklists, or editing/deleting cards) with explicit human approval first.
+- Never edit or delete other people's comments without explicit approval.
 - Never print or paste tokens, keys or passwords anywhere.
 - Never open or copy .env files or anything in data/raw/.
 
